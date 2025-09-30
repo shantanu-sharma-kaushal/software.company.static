@@ -1,0 +1,2 @@
+# software.company.static
+tailwind
